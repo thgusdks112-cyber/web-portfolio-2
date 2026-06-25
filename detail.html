@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectrum Identity System — Design Vault Detail</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Web Fonts: Outfit & Inter for high quality UI aesthetics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- [Header] Brand Identity and Primary Navigation -->
+  <header class="global-header">
+    <div class="header-container">
+      <a href="index.html" class="logo-link" aria-label="Design Vault Home">
+        <span class="logo-text">Design Vault</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#featured" class="nav-link">Featured</a></li>
+          <li><a href="index.html#categories" class="nav-link">Categories</a></li>
+          <li><a href="index.html#submit" class="nav-link">Submit</a></li>
+          <li><a href="index.html#aside-tips" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- [Main] Core Content Area for Project Detail -->
+  <main class="main-content detail-page">
+    
+    <!-- 1. Detail Hero / Header Banner -->
+    <section class="detail-hero" aria-labelledby="detail-project-title">
+      <div class="section-container">
+        <!-- Back link -->
+        <a href="index.html" class="back-link" aria-label="메인 페이지로 돌아가기">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          Back to Gallery
+        </a>
+        
+        <div class="detail-header-info">
+          <span class="category-chip active">Branding</span>
+          <h1 id="detail-project-title" class="detail-headline">Spectrum Identity System</h1>
+          <p class="detail-subtext">차세대 미디어 플랫폼 Aether Media를 위한 다이내믹 시각 아이덴티티 및 브랜딩 설계 과정.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Detail Showcase Banner Image -->
+    <section class="detail-banner" aria-label="프로젝트 대표 이미지">
+      <div class="section-container">
+        <div class="detail-banner-wrapper">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80" alt="Spectrum Identity System Full Presentation Showcase" class="detail-hero-image">
+          <div class="gradient-overlay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Project Metadata & Overview Grid -->
+    <section class="detail-info-section" aria-label="프로젝트 요약 정보">
+      <div class="section-container">
+        <div class="detail-grid-layout">
+          <!-- Metadata Table -->
+          <div class="metadata-column">
+            <h2 class="detail-section-title">Project Info</h2>
+            <dl class="metadata-list">
+              <div class="meta-item">
+                <dt>Client</dt>
+                <dd>Aether Media Platform</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Designer</dt>
+                <dd>Studio Aura</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Role</dt>
+                <dd>Lead Brand Designer</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Date</dt>
+                <dd>June 2026</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Description Column -->
+          <div class="content-column">
+            <h2 class="detail-section-title">Overview</h2>
+            <p class="project-para">
+              Aether Media는 디지털 기술과 인간의 감각을 연결하는 글로벌 가상 미디어 플랫폼입니다. Studio Aura는 디지털 스크린 환경과 오프라인 공간을 넘나드는 유연한 브랜딩 아이덴티티가 필요했던 Aether를 위해, 끊임없이 움직이고 확장하는 빛의 스펙트럼에서 영감을 얻은 <strong>'Spectrum Identity System'</strong>을 개발했습니다.
+            </p>
+            <p class="project-para">
+              이 프로젝트는 고정된 하나의 정적 로고 형태에 머물지 않고, 데이터와 사용자 상호작용에 대응하여 실시간으로 변화하는 반응형 로고 제너레이티브 디자인을 채택했습니다. 브랜드의 일관성을 잃지 않으면서도 각 미디어 채널의 특색을 살릴 수 있도록 가이드라인을 세심하게 정립했습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Design Process & Asset Gallery Section -->
+    <section class="detail-gallery-section" aria-label="디자인 프로세스 갤러리">
+      <div class="section-container">
+        <h2 class="detail-gallery-title">Design Process & Details</h2>
+        <div class="process-grid">
+          <!-- Image Card 1 -->
+          <figure class="process-card">
+            <div class="process-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="UI Wireframe design details">
+            </div>
+            <figcaption class="process-caption">
+              <h3>01. Concept & Wireframing</h3>
+              <p>빛이 굴절되고 퍼져나가는 물리학적 원리를 그리드 시스템으로 재구축하는 설계 과정입니다.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Image Card 2 -->
+          <figure class="process-card">
+            <div class="process-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="Color palette selection and system">
+            </div>
+            <figcaption class="process-caption">
+              <h3>02. Color Palette & Typography</h3>
+              <p>신뢰와 깊이를 전하는 네이비 컬러와 에너지 넘치는 일렉트릭 블루, 네온 컬러의 대비 시스템.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Related/Next Projects -->
+    <section class="detail-related-section" aria-labelledby="related-title">
+      <div class="section-container">
+        <h2 id="related-title" class="related-section-title">Related Projects</h2>
+        <div class="related-grid">
+          <!-- Card 1 (Related App) -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Neumorphic Health App">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">App Design</span>
+              <h3 class="card-title">Neumorphic Health App</h3>
+              <p class="card-description">부드러운 음영과 미니멀 디자인을 결합한 헬스케어 동반자 모바일 앱.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Soyeon Park</span>
+                <a href="detail.html" class="card-link" aria-label="Neumorphic Health App 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 (Related Web) -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Editorial Agency Web">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Web Design</span>
+              <h3 class="card-title">Editorial Agency Web</h3>
+              <p class="card-description">독창적인 활자 스타일과 타이포그래피 기반의 모던 에이전시 웹 디자인.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Minwoo Kim</span>
+                <a href="detail.html" class="card-link" aria-label="Editorial Agency Web 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- [Footer] Footer Information -->
+  <footer class="global-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">Design Vault</span>
+        <p class="footer-brand-sub">Curated design portfolio collection.</p>
+      </div>
+      <div class="footer-links">
+        <nav aria-label="Footer Navigation">
+          <ul class="footer-menu">
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Instagram</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Design Vault. Curated design portfolio collection.</p>
+      <p class="creator-tag">제작자: 오즈코딩스쿨 PD11기 안소현</p>
+    </div>
+  </footer>
+
+</body>
+</html>

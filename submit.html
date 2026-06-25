@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Portfolio — Design Vault</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Web Fonts: Outfit & Inter for high quality UI aesthetics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- [Header] Brand Identity and Primary Navigation -->
+  <header class="global-header">
+    <div class="header-container">
+      <a href="index.html" class="logo-link" aria-label="Design Vault Home">
+        <span class="logo-text">Design Vault</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#featured" class="nav-link">Featured</a></li>
+          <li><a href="index.html#categories" class="nav-link">Categories</a></li>
+          <li><a href="submit.html" class="nav-link active">Submit</a></li>
+          <li><a href="index.html#aside-tips" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- [Main] Core Content Area for Submit Form -->
+  <main class="main-content submit-page">
+    
+    <!-- Hero Banner for Submit Page -->
+    <section class="submit-hero" aria-labelledby="form-heading">
+      <div class="section-container">
+        <a href="index.html" class="back-link" aria-label="메인 페이지로 돌아가기">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          Back to Gallery
+        </a>
+        <h1 id="form-heading" class="submit-page-title">Submit Your Work</h1>
+        <p class="submit-page-subtitle">여러분의 소중하고 멋진 프로젝트를 Design Vault 에디터와 커뮤니티에 공유해보세요.</p>
+      </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="form-section">
+      <div class="section-container">
+        <div class="form-wrapper">
+          <form action="#" method="POST" class="portfolio-form">
+            
+            <div class="form-grid">
+              <!-- Designer Info Group -->
+              <fieldset class="form-group">
+                <legend class="form-legend">Designer Info</legend>
+                
+                <div class="input-control">
+                  <label for="designer-name">이름 또는 스튜디오명 <span class="required">*</span></label>
+                  <input type="text" id="designer-name" name="designer-name" placeholder="예: 안소현 또는 Studio Aura" required>
+                </div>
+                
+                <div class="input-control">
+                  <label for="designer-email">연락처 이메일 <span class="required">*</span></label>
+                  <input type="email" id="designer-email" name="designer-email" placeholder="예: contact@designvault.com" required>
+                </div>
+              </fieldset>
+
+              <!-- Project Info Group -->
+              <fieldset class="form-group">
+                <legend class="form-legend">Project Details</legend>
+                
+                <div class="input-control">
+                  <label for="project-title">프로젝트 이름 <span class="required">*</span></label>
+                  <input type="text" id="project-title" name="project-title" placeholder="예: Spectrum Identity System" required>
+                </div>
+                
+                <div class="input-control">
+                  <label for="project-category">카테고리 <span class="required">*</span></label>
+                  <div class="select-wrapper">
+                    <select id="project-category" name="project-category" required>
+                      <option value="" disabled selected>카테고리를 선택하세요</option>
+                      <option value="branding">Branding</option>
+                      <option value="web-design">Web Design</option>
+                      <option value="app-design">App Design</option>
+                      <option value="graphic">Graphic</option>
+                      <option value="editorial">Editorial</option>
+                      <option value="motion">Motion</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="input-control full-width">
+                  <label for="project-desc">프로젝트 소개글 <span class="required">*</span></label>
+                  <textarea id="project-desc" name="project-desc" rows="5" placeholder="디자인의 기획 의도, 핵심 솔루션, 성과 등을 3~4줄로 명확히 적어주세요." required></textarea>
+                </div>
+              </fieldset>
+
+              <!-- Media Upload Group -->
+              <fieldset class="form-group full-width">
+                <legend class="form-legend">Project Media</legend>
+                
+                <div class="input-control full-width">
+                  <label>프로젝트 썸네일 이미지 업로드 <span class="required">*</span></label>
+                  <div class="drag-drop-area">
+                    <div class="upload-icon-wrapper">
+                      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    </div>
+                    <p class="upload-hint">파일을 드래그 앤 드롭하거나 <strong>이곳을 클릭하여</strong> 업로드하세요.</p>
+                    <span class="upload-spec">PNG, JPG, WEBP (최대 5MB, 권장 가로세로 비율 4:3)</span>
+                    <input type="file" id="thumbnail-file" name="thumbnail-file" accept="image/*" class="file-input" required>
+                  </div>
+                </div>
+
+                <div class="input-control full-width">
+                  <label for="external-link">포트폴리오 외부 상세 링크 (웹사이트, 비핸스 등)</label>
+                  <input type="url" id="external-link" name="external-link" placeholder="https://behance.net/yourproject">
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Agreement & Submit -->
+            <div class="form-footer">
+              <label class="checkbox-control" for="agree-terms">
+                <input type="checkbox" id="agree-terms" name="agree-terms" required>
+                <span class="checkbox-box"></span>
+                <span class="checkbox-label">개인정보 수집 이용 안내 및 작품 제출 운영 방침에 동의합니다. <span class="required">*</span></span>
+              </label>
+              
+              <button type="submit" class="btn btn-primary submit-form-btn">작업물 등록하기</button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- [Footer] Footer Information -->
+  <footer class="global-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">Design Vault</span>
+        <p class="footer-brand-sub">Curated design portfolio collection.</p>
+      </div>
+      <div class="footer-links">
+        <nav aria-label="Footer Navigation">
+          <ul class="footer-menu">
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Instagram</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Design Vault. Curated design portfolio collection.</p>
+      <p class="creator-tag">제작자: 오즈코딩스쿨 PD11기 안소현</p>
+    </div>
+  </footer>
+
+</body>
+</html>

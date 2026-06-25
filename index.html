@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Vault — Premium Design Portfolio Archive</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Web Fonts: Outfit & Inter for high quality UI aesthetics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- [Header] Brand Identity and Primary Navigation -->
+  <header class="global-header">
+    <div class="header-container">
+      <a href="index.html" class="logo-link" aria-label="Design Vault Home">
+        <span class="logo-text">Design Vault</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="submit.html" class="nav-link">Submit</a></li>
+          <li><a href="#aside-tips" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- [Main] Main Core Content Area -->
+  <main class="main-content">
+    
+    <!-- 1. Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-container">
+        <div class="hero-text-area">
+          <h2 id="hero-title" class="hero-headline">감각적인 디자인<br>포트폴리오를 한곳에</h2>
+          <p class="hero-subtext">
+            브랜딩, 웹, 앱, 그래픽 디자인 작업물을 큐레이션하여 소개하는 Design Vault 포트폴리오 아카이브
+          </p>
+          <div class="hero-actions">
+            <a href="#latest" class="btn btn-primary">포트폴리오 둘러보기</a>
+            <a href="submit.html" class="btn btn-secondary">작업물 등록하기</a>
+          </div>
+        </div>
+        
+        <!-- Interactive Preview Card -->
+        <div class="hero-preview-area">
+          <article class="portfolio-card hero-preview-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" alt="Spectrum Identity System">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip active">Branding</span>
+              <h3 class="card-title">Spectrum Identity System</h3>
+              <p class="card-description">
+                차세대 미디어 플랫폼을 위한 다이내믹 시각 아이덴티티 및 브랜딩 설계.
+              </p>
+              <div class="card-footer">
+                <span class="designer-name">by Studio Aura</span>
+                <a href="detail.html" class="card-link" aria-label="Spectrum Identity System 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Portfolio Section -->
+    <section id="featured" class="section featured-section" aria-labelledby="featured-title">
+      <div class="section-container">
+        <h2 id="featured-title" class="section-title">Featured Portfolio</h2>
+        <p class="section-subtitle">주목할 만한 디자인 프로젝트를 소개합니다.</p>
+        
+        <div class="featured-grid">
+          <!-- Card 1 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Editorial Agency Web">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Web Design</span>
+              <h3 class="card-title">Editorial Agency Web</h3>
+              <p class="card-description">독창적인 활자 스타일과 타이포그래피 기반의 모던 에이전시 웹 디자인.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Minwoo Kim</span>
+                <a href="detail.html" class="card-link" aria-label="Editorial Agency Web 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=80" alt="Neumorphic Health App">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">App Design</span>
+              <h3 class="card-title">Neumorphic Health App</h3>
+              <p class="card-description">부드러운 음영과 미니멀 디자인을 결합한 헬스케어 동반자 모바일 앱.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Soyeon Park</span>
+                <a href="detail.html" class="card-link" aria-label="Neumorphic Health App 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=800&q=80" alt="Futuristic Poster Series">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Graphic</span>
+              <h3 class="card-title">Futuristic Poster Series</h3>
+              <p class="card-description">메타버스 테마와 기하학적 형태를 접목한 포스터 디자인 시리즈.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Jiwon Lee</span>
+                <a href="detail.html" class="card-link" aria-label="Futuristic Poster Series 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Categories Section -->
+    <section id="categories" class="section categories-section" aria-labelledby="categories-title">
+      <div class="section-container">
+        <h2 id="categories-title" class="section-title">Browse by Category</h2>
+        
+        <div class="category-chips-wrapper">
+          <a href="#" class="category-chip-interactive active">Branding</a>
+          <a href="#" class="category-chip-interactive">Web Design</a>
+          <a href="#" class="category-chip-interactive">App Design</a>
+          <a href="#" class="category-chip-interactive">Graphic</a>
+          <a href="#" class="category-chip-interactive">Editorial</a>
+          <a href="#" class="category-chip-interactive">Motion</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portfolio Grid Section (Latest Works) -->
+    <section id="latest" class="section grid-section" aria-labelledby="grid-title">
+      <div class="section-container">
+        <h2 id="grid-title" class="section-title">Latest Works</h2>
+        
+        <div class="portfolio-grid">
+          <!-- Card 1 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80" alt="Minimalist Book Design">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Editorial</span>
+              <h3 class="card-title">Minimalist Book Design</h3>
+              <p class="card-description">여백의 미와 독특한 종이 질감을 시각화한 에디토리얼 북 커버 아트웍.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Hwan Choi</span>
+                <a href="detail.html" class="card-link" aria-label="Minimalist Book Design 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Fintech Dashboard">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">App Design</span>
+              <h3 class="card-title">Fintech Dashboard</h3>
+              <p class="card-description">복잡한 금융 통계 지표를 한눈에 파악할 수 있는 다크모드 금융 대시보드.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Yejin Kang</span>
+                <a href="detail.html" class="card-link" aria-label="Fintech Dashboard 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Eco-friendly Cosmetic Packaging">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Branding</span>
+              <h3 class="card-title">Eco-friendly Cosmetic Packaging</h3>
+              <p class="card-description">친환경 라이프스타일 뷰티 브랜드를 위한 내추럴 화장품 패키지 디자인.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Junseo Oh</span>
+                <a href="detail.html" class="card-link" aria-label="Eco-friendly Packaging 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Interactive Portfolio Website">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Web Design</span>
+              <h3 class="card-title">Interactive Portfolio Website</h3>
+              <p class="card-description">모션 그래픽과 마이크로 인터랙션을 결합한 개인 작가용 포트폴리오 웹사이트.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Subin Lim</span>
+                <a href="detail.html" class="card-link" aria-label="Interactive Portfolio Website 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="Brand Promotion Motion Clip">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Motion</span>
+              <h3 class="card-title">Brand Promotion Motion Clip</h3>
+              <p class="card-description">브랜드 스토리를 기하학적 조형 요소와 함께 감각적으로 연출한 3D 모션 영상.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Minji Jung</span>
+                <a href="detail.html" class="card-link" aria-label="Brand Motion Clip 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="portfolio-card">
+            <div class="card-thumbnail" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="Cyberpunk Album Artwork">
+              <div class="gradient-overlay"></div>
+            </div>
+            <div class="card-body">
+              <span class="category-chip">Graphic</span>
+              <h3 class="card-title">Cyberpunk Album Artwork</h3>
+              <p class="card-description">네온 컬러와 거친 그레인 텍스처를 조합한 일렉트로닉 밴드 앨범 커버 디자인.</p>
+              <div class="card-footer">
+                <span class="designer-name">by Dohyeon Nam</span>
+                <a href="detail.html" class="card-link" aria-label="Cyberpunk Album Artwork 프로젝트 상세보기">View Project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Submit CTA Section -->
+    <section id="submit" class="submit-cta-section" aria-labelledby="submit-title">
+      <div class="submit-container">
+        <h2 id="submit-title" class="submit-headline">당신의 디자인을 소개해보세요</h2>
+        <p class="submit-subtext">Design Vault는 감각적인 포트폴리오를 기다리고 있습니다. 여러분의 걸작을 널리 보여주세요.</p>
+        <a href="submit.html" class="btn btn-primary cta-btn">포트폴리오 제출하기</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- [Aside] Informational Sidebar / Tips -->
+  <aside id="aside-tips" class="editor-tips-section" aria-labelledby="aside-title">
+    <div class="aside-container">
+      <h2 id="aside-title" class="aside-title">Editor's Note & Tips</h2>
+      <div class="tips-grid">
+        <article class="tip-card">
+          <div class="tip-num">01</div>
+          <h3 class="tip-headline">핵심 메시지에 집중하세요</h3>
+          <p class="tip-content">포트폴리오의 첫 3초가 전체 인상을 결정합니다. 가장 자신 있는 고품질 비주얼 프로젝트를 최상단에 배치하세요.</p>
+        </article>
+        <article class="tip-card">
+          <div class="tip-num">02</div>
+          <h3 class="tip-headline">과정을 스토리로 담아내세요</h3>
+          <p class="tip-content">단순 완성본 나열보다는 문제 해결 과정, 와이어프레임, 컬러 선정 등 비하인드 스토리가 더 큰 신뢰를 줍니다.</p>
+        </article>
+        <article class="tip-card">
+          <div class="tip-num">03</div>
+          <h3 class="tip-headline">명확한 롤과 성과를 기술하세요</h3>
+          <p class="tip-content">공동 작업물인 경우 본인의 참여 기여도(%)와 구체적인 직무(UI 기획, 그래픽 디자인 등)를 명기해야 신뢰를 얻습니다.</p>
+        </article>
+      </div>
+    </div>
+  </aside>
+
+  <!-- [Footer] Footer Information -->
+  <footer class="global-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">Design Vault</span>
+        <p class="footer-brand-sub">Curated design portfolio collection.</p>
+      </div>
+      <div class="footer-links">
+        <nav aria-label="Footer Navigation">
+          <ul class="footer-menu">
+            <li><a href="#" class="footer-link">About</a></li>
+            <li><a href="#" class="footer-link">Instagram</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Design Vault. Curated design portfolio collection.</p>
+      <p class="creator-tag">제작자: 오즈코딩스쿨 PD11기 안소현</p>
+    </div>
+  </footer>
+
+</body>
+</html>
